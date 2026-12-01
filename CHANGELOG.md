@@ -1,3 +1,9 @@
+## [4.5.10](https://github.com/disafronov/sopds/compare/v4.5.9...v4.5.10) (2026-12-01)
+
+### Code Refactoring
+
+* deps ([708e9bf](https://github.com/disafronov/sopds/commit/708e9bfe1219a28c33daba947eec2928fb8389ad))
+
 ## [4.5.9](https://github.com/disafronov/sopds/compare/v4.5.8...v4.5.9) (2026-11-23)
 
 ### Code Refactoring
