@@ -1,4 +1,3 @@
-# syntax = docker/dockerfile:1.7
 ARG NODE_VERSION=24
 
 FROM node:${NODE_VERSION}-bookworm-slim AS frontend
