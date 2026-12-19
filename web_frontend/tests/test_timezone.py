@@ -33,12 +33,12 @@ class TestTimezoneMiddleware:
         assert str(timezone.get_current_timezone()) == "Europe/Moscow"
 
     def test_percent_encoded_cookie_activates_timezone(self) -> None:
-        request = self.factory.get("/", HTTP_COOKIE="timezone=Asia%2FYerevan")
+        request = self.factory.get("/", HTTP_COOKIE="timezone=Etc%2FGMT-4")
 
         self.middleware(request)
 
         assert request.timezone_detected is True  # type: ignore[attr-defined]
-        assert str(timezone.get_current_timezone()) == "Asia/Yerevan"
+        assert str(timezone.get_current_timezone()) == "Etc/GMT-4"
 
     def test_invalid_cookie_deactivates_and_marks_undetected(self) -> None:
         request = self.factory.get("/", HTTP_COOKIE="timezone=Not%2FA%2FTimezone")
