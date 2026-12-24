@@ -19,7 +19,7 @@ RUN --mount=type=bind,source=assets/package.json,target=package.json \
 
 FROM ghcr.io/astral-sh/uv:0.14.0 AS uv
 
-FROM ubuntu:noble-20261110 AS base
+FROM ubuntu:noble-20261214 AS base
 
 # ENVs
 ENV PYTHONDONTWRITEBYTECODE=1 \
