@@ -442,11 +442,11 @@ wheels = [
 
 [[package]]
 name = "django-constance"
-version = "4.5.0"
+version = "4.6.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e4/96/c4980722d8cce79d600b1cca8436d02b84eea8f79d009174c28da4cbf28a/django_constance-4.5.0.tar.gz", hash = "sha256:a467fd202449e508e120dbee5bb6410103bc418140bb1be87eef3c270240407f", size = 187719, upload-time = "2026-10-28T15:12:38.45Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/81/31/711198257094e6e936c1a9496cedf17b72da84f958cc1cc32041928a60eb/django_constance-4.6.0.tar.gz", hash = "sha256:9bcb061eac99f6427852a1de523f28e985214e68c7e3b5a329d3fb73753beb4c", size = 192344, upload-time = "2026-12-24T15:46:26.31Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/15/62/dee274de0ef07b44a60eba3e30acefb85aa2d126e2cc455bb32e856bf47b/django_constance-4.5.0-py3-none-any.whl", hash = "sha256:b3ff93c231f86786aa0d6606c72cf1ea26393500defdfe11e3b0f2c172a30b94", size = 69324, upload-time = "2026-10-28T15:12:36.926Z" },
+    { url = "https://files.pythonhosted.org/packages/d7/e3/6e855f2f340adf89ffae90df6376a4f4fb9c42ba31cf24f4ff6d086cb413/django_constance-4.6.0-py3-none-any.whl", hash = "sha256:10eabeb6395f261c7779fa623575ee6bc34e1c4b11799e27bcf5859252d62457", size = 70746, upload-time = "2026-12-24T15:46:24.932Z" },
 ]
 
 [[package]]
